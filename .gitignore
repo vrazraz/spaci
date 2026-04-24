@@ -1,0 +1,38 @@
+# Rust / Cargo
+/target
+*.pdb
+
+# IDE / editor
+/.vscode
+/.idea
+/.zed
+*.swp
+*.swo
+*~
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Environment / local config
+.env
+.env.*
+!.env.example
+
+# Credentials / signing (never commit)
+*.pfx
+*.p12
+*.pem
+*.key
+*.snk
+signing-metadata.json
+cert.*
+
+# Profiler output
+dhat-heap.json
+dhat-heap.*.json
+
+# Local builds / tooling
+/dist
+/out
